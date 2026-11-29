@@ -1114,6 +1114,14 @@ PrefabInstance:
       propertyPath: endLag
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 26.044575
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 12.522287
+      objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 185.3
@@ -1721,6 +1729,14 @@ PrefabInstance:
       propertyPath: lines
       value: Dash with <color="red">SHIFT.</color> Your dash is represented by your stopwatch, when the arm fully rotates, you can dash again.
       objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 9.308264
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 4.154132
+      objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 60.1
@@ -1923,6 +1939,14 @@ PrefabInstance:
     - target: {fileID: 2635492856318588301, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: lines
       value: <color="red">Wall Jump</color> by jumping on a wall. You can't jump off the same wall twice in a row.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 5.443958
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 2.221979
       objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -35783,6 +35807,14 @@ PrefabInstance:
       propertyPath: lines
       value: Move with <color=RED>A and D</color> or <color=RED><- and -></color>. Press <color=RED>P</color> to freecam
       objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 20.031721
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 9.515861
+      objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.01
@@ -35867,6 +35899,14 @@ PrefabInstance:
     - target: {fileID: 2635492856318588301, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: lines
       value: High Jump by <color="red>HOLDING SPACE</color>
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 10.081129
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 4.5405645
       objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -36224,6 +36264,14 @@ PrefabInstance:
       propertyPath: lines
       value: Cover long distances with <color="red">JUMP+DASH</color>
       objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 13.075965
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 6.0379825
+      objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 105.3
@@ -36304,6 +36352,14 @@ PrefabInstance:
     - target: {fileID: 2635492856318588301, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: lines
       value: 'Jump onto the vine to cross the lava. You are also able to jump off and run on top of the vine. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 21.09441
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 10.047205
       objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -37635,6 +37691,14 @@ PrefabInstance:
     - target: {fileID: 2635492856318588301, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: lines
       value: Jump with <color="red>SPACE</color>
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 21.770658
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 10.385329
       objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
