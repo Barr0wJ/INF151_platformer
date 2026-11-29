@@ -36715,7 +36715,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2635492856318588301, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: lines
-      value: Try using a <color="red">Wall Jump + Dash. Wall jumping allows you to once more.
+      value: Try using a <color="red">Wall Jump + Dash. </color>Wall jumping allows you to <COLOR=red>dash</color> once more.
       objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
