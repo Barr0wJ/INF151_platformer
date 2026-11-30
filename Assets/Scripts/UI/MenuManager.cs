@@ -6,6 +6,7 @@ using UnityEngine.UI; // Needed for the Slider
 using TMPro; // Needed for the Button Text
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
+using UnityEngine.Audio;
 
 public class MenuManager : MonoBehaviour
 {
@@ -25,6 +26,13 @@ public class MenuManager : MonoBehaviour
         {"Level0", "Level 1", "Level 2", "Level 3" };
 
     public Slider volumeSlider;
+
+    private const string MusicVolumePreferenceKey = "MusicVolume";
+    private const string MusicVolumeParameter = "MusicVolume";
+
+    public Slider musicVolumeSlider;
+    [SerializeField] private AudioMixer audioMixer;
+
     [SerializeField] private Button typingDifficultyButton;
 
     
@@ -54,6 +62,16 @@ public class MenuManager : MonoBehaviour
         {
             volumeSlider.value = savedVolume;
         }
+
+        float savedMusicVolume = Mathf.Clamp01(
+            PlayerPrefs.GetFloat(MusicVolumePreferenceKey, 1f));
+
+        if (musicVolumeSlider != null)
+        {
+            musicVolumeSlider.value = savedMusicVolume;
+        }
+
+        SetMusicVolume(savedMusicVolume);
 
         PlayerKeybinds.Load();
         UpdateKeybindLabels();
@@ -538,6 +556,27 @@ public class MenuManager : MonoBehaviour
         float volume = Mathf.Clamp01(volumeSlider.value);
         AudioListener.volume = volume;
         PlayerPrefs.SetFloat(VolumePreferenceKey, volume);
+        PlayerPrefs.Save();
+    }
+
+    public void SetMusicVolume(float volume)
+    {
+        if (audioMixer == null)
+        {
+            Debug.LogError("Cannot set music volume because the audio mixer is not assigned.");
+            return;
+        }
+
+        volume = Mathf.Clamp01(volume);
+        float decibels = volume <= 0.0001f ? -80f : Mathf.Log10(volume) * 20f;
+
+        if (!audioMixer.SetFloat(MusicVolumeParameter, decibels))
+        {
+            Debug.LogError($"Could not set the exposed mixer parameter '{MusicVolumeParameter}'.");
+            return;
+        }
+
+        PlayerPrefs.SetFloat(MusicVolumePreferenceKey, volume);
         PlayerPrefs.Save();
     }
 

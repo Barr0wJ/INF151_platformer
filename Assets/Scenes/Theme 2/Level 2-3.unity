@@ -583,6 +583,10 @@ PrefabInstance:
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: 88007d586e1cd5e428b6d72871742153, type: 3}
+    - target: {fileID: 1767950127452175487, guid: d0df15f97130fbf499d8404b21e6e725, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: -4862942288940273251, guid: 69e76fc46461e65418ac157084b87cbc, type: 2}
     - target: {fileID: 4410819920321270924, guid: d0df15f97130fbf499d8404b21e6e725, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1918.1504
