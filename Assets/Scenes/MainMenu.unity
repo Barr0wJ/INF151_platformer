@@ -5384,9 +5384,13 @@ MonoBehaviour:
   settingsPanel: {fileID: 108375025}
   highScoresPanel: {fileID: 1495082717}
   highScoreSceneNames:
+  - Level0
   - Level 1
   - Level 2
   - Level 3
+  - Level 2-1
+  - Level 2-2
+  - Level 2-3
   volumeSlider: {fileID: 300977583}
   musicVolumeSlider: {fileID: 1105615907}
   audioMixer: {fileID: 24100000, guid: 69e76fc46461e65418ac157084b87cbc, type: 2}
