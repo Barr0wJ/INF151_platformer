@@ -23,7 +23,7 @@ public class MenuManager : MonoBehaviour
 
     [Tooltip("Add each level's Unity scene name here to include it in the high scores page.")]
     [SerializeField] private string[] highScoreSceneNames =
-        {"Level0", "Level 1", "Level 2", "Level 3" };
+        {"Level0", "Level 1", "Level 2", "Level 3", "Level 2-1", "Level 2-2", "Level 2-3"};
 
     public Slider volumeSlider;
 
