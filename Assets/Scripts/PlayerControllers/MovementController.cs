@@ -27,7 +27,6 @@ public class MovementController : MonoBehaviour
     [SerializeField] private float wallCheckDistance = 0.2f;
 
 
-
     [Header("Dash Settings")]
     [SerializeField] private float dashSpeed = 15f;
     [SerializeField] private float dashDur = 0.2f;
@@ -68,6 +67,8 @@ public class MovementController : MonoBehaviour
 
     [SerializeField] private Stopwatch_Speed stopwatchSpeed;
 
+    [Header("Death Timer")]
+    [SerializeField] private float deathTimer;
 
     public bool movementEnabled = true;
 
@@ -541,7 +542,7 @@ public class MovementController : MonoBehaviour
     {
         if (isObstructed)
         {   // Destroys the script within the player object, might want to change to something else later
-            playerBehaviour.RestartGame(5f);
+            playerBehaviour.RestartGame(deathTimer);
             GameObject.Destroy(this);
             SFXManager.instance.PlaySFX(landSFX, transform, 0.1f, UnityEngine.Random.Range(1, 1.3f));
             animationController.SetState(AnimationState.Dead);
