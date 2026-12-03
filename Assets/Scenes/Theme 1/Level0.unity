@@ -36773,9 +36773,25 @@ PrefabInstance:
       propertyPath: lines
       value: Try using a <color="red">Wall Jump + Dash. </color>Wall jumping allows you to <COLOR=red>dash</color> once more.
       objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.x
+      value: 2.5702972
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Size.y
+      value: 3.956646
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.7851486
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950303638335111521, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
+      propertyPath: m_Offset.y
+      value: 1.478323
+      objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 170
+      value: 166.5
       objectReference: {fileID: 0}
     - target: {fileID: 3834459511347033975, guid: 52b59c24f4d131f4184eebd8d2aa736c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -37374,11 +37390,11 @@ PrefabInstance:
     - {fileID: 6042773946542429064, guid: 783f4564ba028fa47b93989bf228aa88, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 7156663547355201933, guid: 783f4564ba028fa47b93989bf228aa88, type: 3}
-      insertIndex: 2
-      addedObject: {fileID: 1199032399}
-    - targetCorrespondingSourceObject: {fileID: 7156663547355201933, guid: 783f4564ba028fa47b93989bf228aa88, type: 3}
-      insertIndex: 4
+      insertIndex: 0
       addedObject: {fileID: 2061558866}
+    - targetCorrespondingSourceObject: {fileID: 7156663547355201933, guid: 783f4564ba028fa47b93989bf228aa88, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1199032399}
     - targetCorrespondingSourceObject: {fileID: 7156663547355201933, guid: 783f4564ba028fa47b93989bf228aa88, type: 3}
       insertIndex: 5
       addedObject: {fileID: 2065109258}
