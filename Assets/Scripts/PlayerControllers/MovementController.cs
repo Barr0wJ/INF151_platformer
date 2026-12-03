@@ -579,5 +579,10 @@ public class MovementController : MonoBehaviour
                 rb.AddForce(Vector2.right * inputDirection * movementAcceleration * rb.mass);
             }
         }
+        else if ((moveInput.x!=0) && (horizontalSpeed < maxMoveSpeed))
+        {
+                //Debug.Log(horizontalSpeed);
+                rb.AddForce(Vector2.right * inputDirection * (movementAcceleration*.5f) * rb.mass);
+        }
     }
 }
