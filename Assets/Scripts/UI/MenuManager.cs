@@ -41,6 +41,7 @@ public class MenuManager : MonoBehaviour
     public TMP_Text jumpButtonText;
     public TMP_Text slideButtonText;
     public TMP_Text dashButtonText;
+    public TMP_Text freeCamButtonText;
 
     private PlayerAction? pendingRebind;
     private TMP_Text pendingRebindText;
@@ -605,6 +606,11 @@ public class MenuManager : MonoBehaviour
         BeginRebind(PlayerAction.Slide, slideButtonText);
     }
 
+    public void StartRebindFreeCam()
+    {
+        BeginRebind(PlayerAction.FreeCam, freeCamButtonText);
+    }
+
     private void BeginRebind(PlayerAction action, TMP_Text buttonText)
     {
         CancelRebind();
@@ -635,6 +641,7 @@ public class MenuManager : MonoBehaviour
             PlayerKeybinds.MoveLeft, PlayerKeybinds.MoveLeftAlternate));
         SetKeybindLabel(dashButtonText, PlayerKeybinds.FormatBinding(PlayerKeybinds.Dash));
         SetKeybindLabel(slideButtonText, PlayerKeybinds.FormatBinding(PlayerKeybinds.Slide));
+        SetKeybindLabel(freeCamButtonText, PlayerKeybinds.FormatBinding(PlayerKeybinds.FreeCam));
     }
 
     private static void SetKeybindLabel(TMP_Text label, string value)
