@@ -611,6 +611,13 @@ public class MenuManager : MonoBehaviour
         BeginRebind(PlayerAction.FreeCam, freeCamButtonText);
     }
 
+    public void ResetKeybindsToDefaults()
+    {
+        CancelRebind();
+        PlayerKeybinds.ResetToDefaults();
+        UpdateKeybindLabels();
+    }
+
     private void BeginRebind(PlayerAction action, TMP_Text buttonText)
     {
         CancelRebind();

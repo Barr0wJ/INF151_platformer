@@ -117,6 +117,25 @@ public static class PlayerKeybinds
         EnsureLoaded();
     }
 
+    public static void ResetToDefaults()
+    {
+        jump = Key.Space;
+        moveRight = Key.RightArrow;
+        moveRightAlternate = Key.D;
+        moveLeft = Key.LeftArrow;
+        moveLeftAlternate = Key.A;
+        moveUp = Key.W;
+        moveUpAlternate = Key.UpArrow;
+        moveDown = Key.S;
+        moveDownAlternate = Key.DownArrow;
+        dash = Key.LeftShift;
+        slide = Key.LeftCtrl;
+        slideAlternate = Key.RightCtrl;
+        freeCam = Key.P;
+        loaded = true;
+        Save();
+    }
+
     public static void SetBinding(PlayerAction action, Key key)
     {
         EnsureLoaded();
